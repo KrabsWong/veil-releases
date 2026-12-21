@@ -79,6 +79,10 @@ Click the Veil menu bar icon and choose **Preferences…** (or press `⌘,`):
 - **Toolbar & Shortcuts** — Unified tab with a pinned live preview of the floating toolbar at the top. Customize the global capture shortcut, per-tool shortcuts, and toggle which annotation and history buttons appear in the toolbar. Click any shortcut field to record; press `Delete` while recording to clear it, or use the restore icon to reset to defaults.
 - **About Veil** — Version info, manual **Check for Updates…** button, automatic update toggle, and open-source acknowledgements.
 
+## Privacy
+
+Veil does not collect, store, or upload any personal data or screenshots. All capture and redaction happen locally on your Mac. See [PRIVACY.md](PRIVACY.md) for details.
+
 ## License
 
 This repository distributes compiled releases of Veil. See [LICENSE](LICENSE) for details.
