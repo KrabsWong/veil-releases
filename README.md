@@ -14,6 +14,8 @@
 
 ## What is Veil
 
+<img width="623" alt="image" src="https://github.com/user-attachments/assets/7427e01f-dd20-4677-8362-54c9dcb37de2" />
+
 Veil is a native screenshot tool for macOS 26.0 and later that lives quietly in your menu bar without cluttering the Dock. Press a shortcut to freeze the screen instantly and capture any region. It pairs a floating Liquid Glass toolbar with a built-in anti-depix privacy mosaic so you can safely obscure passwords, messages, phone numbers, and other sensitive details before sharing.
 
 ## Key Features
