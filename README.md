@@ -18,6 +18,30 @@
 
 Veil is a native screenshot tool for macOS 26.0 and later that lives quietly in your menu bar without cluttering the Dock. Press a shortcut to freeze the screen instantly and capture any region. It pairs a floating Liquid Glass toolbar with a built-in anti-depix privacy mosaic so you can safely obscure passwords, messages, phone numbers, and other sensitive details before sharing.
 
+<details open>
+<summary><strong>Screenshots</strong></summary>
+
+<br />
+
+<p><strong>Pixel Magnifier &amp; Color Sampling</strong><br />
+<sub>Precision region capture with the pixel magnifier loupe — press <code>C</code> to copy the sampled HEX color.</sub></p>
+<p><img width="640" alt="Region selection with the pixel-precision magnifier loupe and live HEX color sampling" src="https://github.com/user-attachments/assets/9d36d31d-540e-4c31-8373-77c68d2d9232" /></p>
+
+<br />
+
+<p><strong>Floating Liquid Glass Toolbar</strong><br />
+<sub>Annotation, privacy mosaic, pin, save, and copy actions inside the floating Liquid Glass toolbar.</sub></p>
+<p><img width="640" alt="Selected capture region with the floating Liquid Glass annotation toolbar" src="https://github.com/user-attachments/assets/e81ed095-a161-4a46-86c8-8311508c8124" /></p>
+
+</details>
+
+<details>
+<summary><strong>Demo Video</strong></summary>
+
+https://github.com/user-attachments/assets/f676a192-f3cc-479b-8bd4-97a68a8d3ecf
+
+</details>
+
 ## Key Features
 
 - **Instant Multi-Display Freeze Capture** — Freeze all connected displays simultaneously (or only the current display via Preferences), drag to select a region on any screen, and adjust edges or corners with pixel precision.
